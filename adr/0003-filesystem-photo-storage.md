@@ -1,7 +1,7 @@
 ---
 status: accepted
 date: 2026-11-07
-decision-makers: Лихимович А.В., Муравьем Д.А
+decision-makers: Лихимович А.В., Муравьев Д.А
 consulted: Куприянова Д.В.
 ---
 
